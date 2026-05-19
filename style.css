@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  min-height:100vh;
+  font-family:'Poppins',sans-serif;
+  background:#eef2f7;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:30px;
+  color:#2d3748;
+}
+
+.container{
+  width:100%;
+  max-width:1000px;
+}
+
+.main-card{
+  background:#ffffff;
+  border-radius:24px;
+  padding:40px;
+  box-shadow:0 10px 35px rgba(0,0,0,0.08);
+}
+
+h1{
+  text-align:center;
+  color:#2f4858;
+  font-size:42px;
+  margin-bottom:35px;
+  font-weight:700;
+}
+
+.form-group{
+  margin-bottom:22px;
+}
+
+label{
+  display:block;
+  font-size:17px;
+  margin-bottom:10px;
+  font-weight:500;
+  color:#4a5568;
+}
+
+input{
+  width:100%;
+  padding:15px;
+  border:1px solid #d6dde8;
+  border-radius:14px;
+  outline:none;
+  background:#f8fafc;
+  font-size:16px;
+  color:#2d3748;
+  transition:0.3s;
+}
+
+input:focus{
+  border-color:#7aa6c2;
+  background:white;
+  box-shadow:0 0 0 4px rgba(122,166,194,0.15);
+}
+
+input::placeholder{
+  color:#94a3b8;
+}
+
+.error{
+  color:#d9534f;
+  margin-top:8px;
+  font-size:14px;
+}
+
+.button-group{
+  display:flex;
+  gap:15px;
+  margin-top:30px;
+}
+
+button{
+  flex:1;
+  padding:15px;
+  border:none;
+  border-radius:14px;
+  cursor:pointer;
+  font-size:16px;
+  font-weight:600;
+  transition:0.3s;
+}
+
+#getListBtn{
+  background:#6c8ea4;
+  color:white;
+}
+
+#getListBtn:hover{
+  background:#5d7f96;
+  transform:translateY(-2px);
+}
+
+#clearBtn{
+  background:#d8dee9;
+  color:#2d3748;
+}
+
+#clearBtn:hover{
+  background:#c9d3df;
+  transform:translateY(-2px);
+}
+
+.output{
+  margin-top:35px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+}
+
+.panel{
+  background:#f8fafc;
+  border-radius:20px;
+  padding:25px;
+  border:1px solid #e2e8f0;
+}
+
+.panel h2{
+  margin-bottom:20px;
+  font-size:24px;
+  color:#2f4858;
+}
+
+.panel p{
+  margin-bottom:12px;
+  line-height:1.7;
+  color:#4a5568;
+}
+
+ul{
+  padding-left:20px;
+}
+
+li{
+  margin-bottom:12px;
+  color:#4a5568;
+}
+
+.hidden{
+  display:none;
+}
+
+@media(max-width:768px){
+
+  h1{
+    font-size:32px;
+  }
+
+  .main-card{
+    padding:25px;
+  }
+
+  .output{
+    grid-template-columns:1fr;
+  }
+
+  .button-group{
+    flex-direction:column;
+  }
+
+}

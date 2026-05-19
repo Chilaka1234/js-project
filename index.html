@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Packing Checklist</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="main-card">
+
+      <h1>Travel Packing Checklist</h1>
+
+      <form id="travelForm">
+
+        <div class="form-group">
+          <label>Destination</label>
+          <input
+            type="text"
+            id="destination"
+            placeholder="Enter destination"
+          >
+          <p class="error" id="destinationError"></p>
+        </div>
+
+        <div class="form-group">
+          <label>Start Date</label>
+          <input type="date" id="startDate">
+          <p class="error" id="startDateError"></p>
+        </div>
+
+        <div class="form-group">
+          <label>End Date</label>
+          <input type="date" id="endDate">
+          <p class="error" id="endDateError"></p>
+        </div>
+
+        <div class="button-group">
+          <button type="submit" id="getListBtn">
+            Get Packing List
+          </button>
+
+          <button type="button" id="clearBtn">
+            Clear
+          </button>
+        </div>
+
+      </form>
+
+      <section class="output hidden" id="output">
+
+        <div class="panel">
+          <h2>Weather Forecast</h2>
+          <div id="weatherForecast"></div>
+        </div>
+
+        <div class="panel">
+          <h2>Packing List</h2>
+          <ul id="packingList"></ul>
+        </div>
+
+      </section>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

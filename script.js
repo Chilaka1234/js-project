@@ -69,7 +69,7 @@ function validateInputs(){
 function getWeather(destination){
 
   const url =
-  `http://api.weatherstack.com/current?access_key=${API_KEY}&query=${destination}`;
+  `https://api.weatherstack.com/current?access_key=${API_KEY}&query=${destination}`;
 
   weatherForecast.innerHTML = "<p>Loading weather data...</p>";
 
